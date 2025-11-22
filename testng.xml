@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="Regression Test Suite - Food Truck Menu Selection">
+        <classes>
+            <class name="tests.Test001"/>
+
+            <class name="tests.Test002"/>
+
+        </classes>
+    </test>
+</suite>
